@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1050" viewBox="0 0 1900 1050" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333" />
+    </marker>
+    <style>
+      .bg { fill: #fff; }
+      .title { font: 700 34px Arial, Helvetica, sans-serif; fill: #111; }
+      .subtitle { font: 16px Arial, Helvetica, sans-serif; fill: #444; }
+      .panel { fill: #f8f8f8; stroke: #c9c9c9; stroke-width: 2; rx: 16; }
+      .box { fill: #ffffff; stroke: #111; stroke-width: 2.4; rx: 10; }
+      .ctrl { fill: #fff8dc; stroke: #111; stroke-width: 2.4; rx: 10; }
+      .override { fill: #ffecec; stroke: #111; stroke-width: 2.4; rx: 10; }
+      .final { fill: #e8f4ff; stroke: #111; stroke-width: 2.4; rx: 10; }
+      .note { fill: #f4f4f4; stroke: #ccc; stroke-width: 1.5; rx: 10; }
+      .arrow { stroke: #333; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #555; stroke-width: 2.5; fill: none; stroke-dasharray: 9 7; marker-end: url(#arrow); }
+      .label { font: 700 22px Arial, Helvetica, sans-serif; fill: #111; text-anchor: middle; }
+      .txt { font: 17px Arial, Helvetica, sans-serif; fill: #222; text-anchor: middle; }
+      .small { font: 15px Arial, Helvetica, sans-serif; fill: #333; text-anchor: middle; }
+      .left { font: 17px Arial, Helvetica, sans-serif; fill: #222; }
+      .leftBold { font: 700 17px Arial, Helvetica, sans-serif; fill: #111; }
+      .tiny { font: 13px Arial, Helvetica, sans-serif; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1900" height="1050" />
+  <text x="60" y="58" class="title">10 KBD MTU — Cascade Control and Override Architecture</text>
+  <text x="60" y="88" class="subtitle">Functional controls from uploaded philosophy: fuel-gas header pressure master, condenser outlet temperature slave, high/low pressure overrides, optional fuel-quality trim.</text>
+  <rect x="45" y="115" width="1810" height="850" class="panel" />
+
+  <!-- Main cascade row -->
+  <rect x="110" y="225" width="250" height="105" class="box" />
+  <text x="235" y="265" class="label">PT-500</text>
+  <text x="235" y="298" class="txt">Fuel gas header</text>
+  <text x="235" y="322" class="small">pressure measurement</text>
+
+  <rect x="465" y="225" width="260" height="105" class="ctrl" />
+  <text x="595" y="265" class="label">PIC-500</text>
+  <text x="595" y="298" class="txt">Master controller</text>
+  <text x="595" y="322" class="small">remote SP to TIC-101</text>
+
+  <rect x="830" y="225" width="260" height="105" class="ctrl" />
+  <text x="960" y="265" class="label">TIC-101</text>
+  <text x="960" y="298" class="txt">Slave controller</text>
+  <text x="960" y="322" class="small">condenser outlet temperature</text>
+
+  <rect x="1195" y="225" width="250" height="105" class="final" />
+  <text x="1320" y="265" class="label">TCV-101</text>
+  <text x="1320" y="298" class="txt">Cooling-medium valve</text>
+  <text x="1320" y="322" class="small">manipulated variable</text>
+
+  <rect x="1540" y="225" width="250" height="105" class="final" />
+  <text x="1665" y="265" class="label">E-101</text>
+  <text x="1665" y="298" class="txt">Condenser duty</text>
+  <text x="1665" y="322" class="small">changes vapor/LPG split</text>
+
+  <path d="M 360 278 L 465 278" class="arrow" />
+  <text x="412" y="255" class="tiny">PV</text>
+  <path d="M 725 278 L 830 278" class="arrow" />
+  <text x="777" y="255" class="tiny">remote SP</text>
+  <path d="M 1090 278 L 1195 278" class="arrow" />
+  <text x="1142" y="255" class="tiny">output</text>
+  <path d="M 1445 278 L 1540 278" class="arrow" />
+  <text x="1492" y="255" class="tiny">cooling flow</text>
+
+  <!-- Temperature feedback -->
+  <rect x="830" y="430" width="260" height="105" class="box" />
+  <text x="960" y="470" class="label">TT-101</text>
+  <text x="960" y="503" class="txt">E-101 outlet temp</text>
+  <text x="960" y="527" class="small">temperature PV to TIC-101</text>
+  <path d="M 960 430 L 960 330" class="arrow" />
+
+  <!-- Optional quality trim -->
+  <rect x="110" y="430" width="250" height="105" class="box" />
+  <text x="235" y="470" class="label">AIC-501</text>
+  <text x="235" y="503" class="txt">Wobbe / LHV analyzer</text>
+  <text x="235" y="527" class="small">optional fuel-quality trim</text>
+  <path d="M 360 482 C 430 400 485 365 535 330" class="dash" />
+  <text x="465" y="417" class="tiny">optional master / trim input</text>
+
+  <!-- Overrides stacked to avoid crossing text -->
+  <rect x="465" y="635" width="300" height="105" class="override" />
+  <text x="615" y="675" class="label">PIC-501</text>
+  <text x="615" y="708" class="txt">High header pressure</text>
+  <text x="615" y="732" class="small">force maximum condensation</text>
+
+  <rect x="465" y="785" width="300" height="105" class="override" />
+  <text x="615" y="825" class="label">PIC-502</text>
+  <text x="615" y="858" class="txt">Low header pressure</text>
+  <text x="615" y="882" class="small">force minimum condensation</text>
+
+  <rect x="960" y="710" width="300" height="120" class="ctrl" />
+  <text x="1110" y="753" class="label">Override selector</text>
+  <text x="1110" y="787" class="txt">priority / limiter</text>
+  <text x="1110" y="813" class="small">dominates normal cascade</text>
+
+  <path d="M 765 688 L 960 748" class="dash" />
+  <text x="850" y="692" class="tiny">high-P override signal</text>
+  <path d="M 765 838 L 960 792" class="dash" />
+  <text x="850" y="860" class="tiny">low-P override signal</text>
+  <path d="M 1110 710 C 1080 610 1015 450 990 330" class="dash" />
+  <text x="1174" y="588" class="tiny">override correction to TIC-101 / valve target</text>
+
+  <!-- Logic notes -->
+  <rect x="110" y="920" width="1680" height="80" class="note" />
+  <text x="135" y="954" class="leftBold">Lean crude / high demand:</text>
+  <text x="365" y="954" class="left">header pressure drops → PIC-500 raises TIC-101 SP → warmer condenser → less LPG condensation → more vapor fuel.</text>
+  <text x="135" y="982" class="leftBold">Rich crude / low demand:</text>
+  <text x="365" y="982" class="left">header pressure rises → PIC-500 lowers TIC-101 SP → cooler condenser → more LPG condensation → saleable LPG recovery.</text>
+</svg>

@@ -1,0 +1,9 @@
+Stream,From,To,Service,Known now
+S-101,T-101 overhead,E-101,Overhead vapor / light ends,Functional routing only
+S-102,E-101,V-103,Two-phase overhead,Temperature controlled by TIC-101
+S-103,V-103 vapor,Fuel gas header,Vapor fuel gas,Balances furnace + generator demand
+S-104,V-103 liquid,LPG product,Recovered LPG liquid,Maximized when LE surplus exists
+S-105,Tower overhead no-condensables,Fuel gas header,No-condensables / light ends,Functional contribution to fuel header
+S-106,Fuel gas header,FH-101,Fuel gas to fired heater,Priority consumer
+S-107,Fuel gas header,GEG,Fuel gas to generator,Secondary sink
+U-101,Cooling medium supply,E-101 via TCV-101,Cooling medium,Manipulated variable

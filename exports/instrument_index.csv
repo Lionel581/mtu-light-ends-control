@@ -1,0 +1,9 @@
+Tag,Type,Location,Function,Final data needed
+PT-500,Pressure transmitter,Fuel gas header,Header pressure PV to PIC-500,"Range, alarm/trip points"
+PIC-500,Pressure indicating controller,Control system,Master controller; sends remote SP to TIC-101,"Normal SP, tuning, limits"
+TT-101,Temperature transmitter,E-101 outlet,Condenser outlet temperature PV to TIC-101,"Range, thermowell details"
+TIC-101,Temperature indicating controller,Control system,Slave controller; manipulates TCV-101,"SP limits, tuning, override actions"
+TCV-101,Temperature control valve,Cooling medium to E-101,Controls condenser cooling duty,"Cv, fail position, actuator, valve body"
+PIC-501,Pressure override controller,Fuel gas header,High-pressure override; max condensation,Override threshold and reset logic
+PIC-502,Pressure override controller,Fuel gas header,Low-pressure override; min condensation,Burner stability/trip margin
+AIC-501,Analyzer indicating controller,Fuel gas header,Optional Wobbe/LHV analyzer or trim controller,Fuel quality target and analyzer spec

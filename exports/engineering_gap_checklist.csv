@@ -1,0 +1,11 @@
+Area,Missing item
+Piping,"Line numbers, line sizes, materials, piping class, insulation/heat tracing"
+Valves,"Manual valves, block/bypass valves, check valves, drains, vents, sample points"
+Control valves,"TCV-101 valve size/Cv, fail position, actuator type, air failure action"
+Relief/safety,"PSV tags, relief cases, discharge destination, flare/closed vent philosophy"
+Equipment,"Design pressure/temperature, normal operating data, nozzles, internals"
+Instruments,"Instrument ranges, signal type, alarms, trips, interlocks, SIL/LOPA if applicable"
+Process data,"Stream flowrates, composition, LHV/Wobbe, temperature, pressure, phase splits"
+Utilities,Cooling medium supply/return conditions and available duty
+Generator,"Fuel gas quality limits, load profile, pressure requirement, knock-out requirements"
+Fired heater,"Burner pressure limits, minimum fuel pressure, trip limits, fuel train P&ID"

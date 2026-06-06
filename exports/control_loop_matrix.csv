@@ -1,0 +1,7 @@
+Loop,Trigger,Action,Purpose
+PIC-500 / TIC-101 cascade,Normal header pressure control,PIC-500 changes TIC-101 remote SP,Hold fuel gas header pressure while shifting energy between vapor fuel and liquid LPG
+Lean crude / high demand response,Fuel gas header pressure drops,Raise condenser outlet temperature setpoint,Less condensation; more light ends remain vapor fuel
+Rich crude / low demand response,Fuel gas header pressure rises,Lower condenser outlet temperature setpoint,More condensation; recover surplus as LPG liquid
+PIC-501 high-pressure override,Header pressure above safe/high limit,Force maximum condensation,Maximize LPG recovery and avoid routine flaring / pressure buildup
+PIC-502 low-pressure override,Header pressure approaches burner stability limit,Force minimum condensation,Keep light ends in vapor phase for fired heater and generator stability
+AIC-501 fuel quality option,Wobbe/LHV quality target selected,Trim or replace master pressure objective,Improve burner/generator fuel stability

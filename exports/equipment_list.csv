@@ -1,0 +1,7 @@
+Tag,Item,Function,Status
+T-101,Crude Tower,Source of overhead light ends / no-condensables,Conceptual tag from draft
+E-101,Overhead Condenser,Condenses light ends to control vapor/LPG split,Needs datasheet and duty range
+V-103,Overhead Separator,Separates vapor gas and recovered LPG liquid,Needs design P/T and internals
+FH-101,Fired Heater,Primary fuel-gas consumer; heat-duty priority,Needs burner/fuel train details
+GEG,Gas-Engine Generator,Secondary fuel-gas consumer / electrical power generation,Needs fuel specs and load profile
+FGH-500,Fuel Gas Header,Main energy-balance pressure/quality point,Needs operating pressure range
