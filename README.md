@@ -10,10 +10,16 @@ This project is ready for Streamlit Community Cloud.
 
 Use these settings when creating the app:
 
-- Repository: `<your-github-owner>/<your-repository-name>`
+- Repository: `Lionel581/mtu-light-ends-control`
 - Branch: `main`
 - Main file path: `streamlit_app.py`
 - Requirements file: `requirements.txt`
+
+Public app URL:
+
+```text
+https://mtu-light-ends-control.streamlit.app/
+```
 
 ### Deploy Steps
 
